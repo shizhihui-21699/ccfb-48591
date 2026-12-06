@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/samples.ts","./src/components/scoreview.tsx","./src/lib/gongche.test.ts","./src/lib/gongche.ts","./src/lib/jianpu.ts","./src/lib/model.ts","./src/lib/parse.ts","./src/lib/rhythm.ts","./vite.config.ts"],"version":"5.9.3"}
